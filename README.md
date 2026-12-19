@@ -138,3 +138,5 @@ Using the models means agreeing to the [terms of use](TERMS.md): you alone are r
 them and their outputs. The code here is under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0) (`LICENSE`). The model weights carry their own licence, the
 [OpenMDW 1.1](https://openmdw.ai/license/1-1/) for the [Dory](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-NVFP4) builds; see each model card. This is an independent
 community project, unaffiliated with [NVIDIA](https://www.nvidia.com) or [Apple](https://www.apple.com).
+
+Additional license: [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE-MITNC) ([source](https://github.com/the-shop/mitnc)).
